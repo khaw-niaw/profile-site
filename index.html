@@ -29,24 +29,7 @@
   <link rel="shortcut icon" href="/favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-
-  <!-- Google Analytics (GA4) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QHN047XV1Y"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-QHN047XV1Y');
-  </script>
-
-  <!-- Microsoft Clarity -->
-  <script type="text/javascript">
-    (function (c, l, a, r, i, t, y) {
-      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
-      t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
-      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
-    })(window, document, "clarity", "script", "vvpe8lqsrz");
-  </script>
+  <script src="consent.js" defer></script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -55,6 +38,7 @@
     rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="footer.css">
+  <link rel="stylesheet" href="update.css">
 
 
   <!-- JSON-LD Structured Data -->
@@ -129,13 +113,11 @@
     <div class="hero-glow-2" aria-hidden="true"></div>
 
     <div class="hero-content">
-      <p class="hero-eyebrow">Pattaya, Thailand</p>
       <h1 class="hero-name">
         <img src="images/chieto-amano-signature-gold-black-bg.png" alt="天野智仁 - タイ・パタヤのビジネスコネクター" class="hero-name-logo">
         <span class="sr-only">天野智仁 — タイ・パタヤを拠点に日本とタイを繋ぐビジネスコネクター</span>
       </h1>
       <p class="hero-japanese">パタヤで人を繋ぐ</p>
-      <div class="hero-rule" aria-hidden="true"></div>
       <p class="hero-tagline">
         <span>Entrepreneur</span>
         <span class="tagline-sep">&mdash;</span>
@@ -158,9 +140,7 @@
       <div class="identity-grid">
 
         <div class="identity-body fade-in">
-          <span class="section-eyebrow">Identity</span>
           <h2 class="section-title" id="identity-heading">Japan Meets<br>Thailand</h2>
-          <div class="section-rule" aria-hidden="true"></div>
           <p class="identity-jp">パタヤにいる。拠点はずっとここ。</p>
           <p class="identity-jp">やっていることは昔から変わらない。人を繋ぐ。それだけ。</p>
           <p class="identity-jp">東京で経営者同士を繋ぐ場を作っていた頃から、ずっとそうやってきた。パタヤに来たのは妻の地元だったから。ただそれだけ。でも、ここで誰彼構わず繋いでいたら、その話を聞いた日本の仲間たちが訪れてくれるようになった。ありがたい話だと思う。</p>
@@ -175,38 +155,17 @@
           </div> -->
         </div>
 
-        <div class="identity-visual fade-in" style="transition-delay:0.18s;">
-          <div class="identity-visual-bg"></div>
-          <!-- SVG decorative element -->
-          <svg style="position:absolute;inset:0;width:100%;height:100%;opacity:0.04;" viewBox="0 0 480 520"
-            preserveAspectRatio="xMidYMid slice">
-            <line x1="0" y1="130" x2="480" y2="130" stroke="#C9A84C" stroke-width="0.5" />
-            <line x1="0" y1="260" x2="480" y2="260" stroke="#C9A84C" stroke-width="0.5" />
-            <line x1="0" y1="390" x2="480" y2="390" stroke="#C9A84C" stroke-width="0.5" />
-            <line x1="120" y1="0" x2="120" y2="520" stroke="#C9A84C" stroke-width="0.5" />
-            <line x1="240" y1="0" x2="240" y2="520" stroke="#C9A84C" stroke-width="0.5" />
-            <line x1="360" y1="0" x2="360" y2="520" stroke="#C9A84C" stroke-width="0.5" />
-            <circle cx="240" cy="240" r="80" stroke="#C9A84C" stroke-width="0.8" fill="none" />
-            <circle cx="240" cy="240" r="140" stroke="#C9A84C" stroke-width="0.4" fill="none" />
-          </svg>
-          <span class="identity-photo-label">Chieto Amano<br>Pattaya</span>
-          <div class="identity-stats">
-            <div class="stat-row">
-              <span class="stat-num">2007</span>
-              <span class="stat-label">First Company Founded</span>
-            </div>
-            <div class="stat-row">
-              <span class="stat-num">3</span>
-              <span class="stat-label">Active Business Verticals</span>
-            </div>
-            <div class="stat-row">
-              <span class="stat-num">JP × TH</span>
-              <span class="stat-label">Cross-Border Connection</span>
-            </div>
-          </div>
-        </div>
+        <figure class="identity-portrait fade-in">
+          <img src="images/portrait.jpg" alt="天野智仁" width="680" height="680">
+          <figcaption>天野智仁　Chieto Amano</figcaption>
+        </figure>
 
       </div>
+      <dl class="facts fade-in">
+        <div><dt>最初の会社を設立</dt><dd>2007</dd></div>
+        <div><dt>動かしている事業の柱</dt><dd>3</dd></div>
+        <div><dt>タイ法人設立の支援</dt><dd>10社</dd></div>
+      </dl>
     </div>
   </section>
 
@@ -216,9 +175,7 @@
     <img src="images/pattaya-skyline.svg" class="story-skyline" alt="" aria-hidden="true">
     <div class="container">
       <div class="fade-in">
-        <span class="section-eyebrow">Story</span>
         <h2 class="section-title" id="story-heading">The Journey</h2>
-        <div class="section-rule" aria-hidden="true"></div>
         <p class="story-lead">東京から東南アジアへ。<br>そして、パタヤへ。</p>
       </div>
 
@@ -307,36 +264,15 @@
   <section id="projects" aria-labelledby="projects-heading">
     <div class="container projects-intro">
       <div class="fade-in">
-        <span class="section-eyebrow">What I Do</span>
         <h2 class="section-title" id="projects-heading">Business<br>Domains</h2>
-        <div class="section-rule" aria-hidden="true"></div>
       </div>
     </div>
 
     <div class="projects-grid fade-in" style="transition-delay:0.15s;">
 
       <article class="pcard">
-        <div class="pcard-bg pcard-bg-1" aria-hidden="true">
-          <svg class="pcard-grid-svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
-            <line x1="0" y1="75" x2="400" y2="75" stroke="#C9A84C" stroke-width="0.6" />
-            <line x1="0" y1="150" x2="400" y2="150" stroke="#C9A84C" stroke-width="0.6" />
-            <line x1="0" y1="225" x2="400" y2="225" stroke="#C9A84C" stroke-width="0.6" />
-            <line x1="80" y1="0" x2="80" y2="300" stroke="#C9A84C" stroke-width="0.6" />
-            <line x1="160" y1="0" x2="160" y2="300" stroke="#C9A84C" stroke-width="0.6" />
-            <line x1="240" y1="0" x2="240" y2="300" stroke="#C9A84C" stroke-width="0.6" />
-            <line x1="320" y1="0" x2="320" y2="300" stroke="#C9A84C" stroke-width="0.6" />
-            <rect x="140" y="80" width="120" height="8" fill="rgba(201,168,76,0.25)" rx="1" />
-            <rect x="140" y="140" width="120" height="8" fill="rgba(201,168,76,0.25)" rx="1" />
-            <rect x="140" y="200" width="120" height="8" fill="rgba(201,168,76,0.25)" rx="1" />
-            <rect x="148" y="88" width="14" height="52" fill="rgba(201,168,76,0.12)" rx="1" />
-            <rect x="170" y="88" width="14" height="52" fill="rgba(201,168,76,0.12)" rx="1" />
-            <rect x="192" y="88" width="14" height="52" fill="rgba(201,168,76,0.12)" rx="1" />
-            <rect x="214" y="88" width="14" height="52" fill="rgba(201,168,76,0.12)" rx="1" />
-            <rect x="236" y="88" width="14" height="52" fill="rgba(201,168,76,0.12)" rx="1" />
-          </svg>
-        </div>
+        <div class="pcard-bg" aria-hidden="true" style="background-image:url(images/d-reuse.jpg)"></div>
         <div class="pcard-overlay">
-          <span class="pcard-num">01</span>
           <h3 class="pcard-title">リユース事業</h3>
           <p class="pcard-desc">日本品質の良質な中古品をパタヤへ。仕入れから販売まで、リユースビジネスの現場を動かす。</p>
           <p class="pcard-ref">実績：リユース・Toys・ITの3事業を展開中</p>
@@ -344,19 +280,8 @@
       </article>
 
       <article class="pcard">
-        <div class="pcard-bg pcard-bg-2" aria-hidden="true">
-          <svg class="pcard-grid-svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
-            <circle cx="200" cy="150" r="110" stroke="#C9A84C" stroke-width="0.8" fill="none" />
-            <circle cx="200" cy="150" r="85" stroke="#C9A84C" stroke-width="0.5" fill="none" />
-            <circle cx="200" cy="150" r="55" stroke="#C9A84C" stroke-width="0.4" fill="none" stroke-dasharray="4,4" />
-            <line x1="200" y1="40" x2="200" y2="260" stroke="#C9A84C" stroke-width="0.4" />
-            <line x1="90" y1="150" x2="310" y2="150" stroke="#C9A84C" stroke-width="0.4" />
-            <line x1="122" y1="78" x2="278" y2="222" stroke="#C9A84C" stroke-width="0.4" />
-            <line x1="278" y1="78" x2="122" y2="222" stroke="#C9A84C" stroke-width="0.4" />
-          </svg>
-        </div>
+        <div class="pcard-bg" aria-hidden="true" style="background-image:url(images/d-food.svg)"></div>
         <div class="pcard-overlay">
-          <span class="pcard-num">02</span>
           <h3 class="pcard-title">飲食事業</h3>
           <p class="pcard-desc">日本の飲食ブランドをタイで展開。現地オペレーションの構築から運営まで関わる。</p>
           <p class="pcard-ref">実績：2ブランド展開中</p>
@@ -364,9 +289,8 @@
       </article>
 
       <article class="pcard">
-        <div class="pcard-bg pcard-bg-4" aria-hidden="true"></div>
+        <div class="pcard-bg" aria-hidden="true" style="background-image:url(images/d-support.svg)"></div>
         <div class="pcard-overlay">
-          <span class="pcard-num">03</span>
           <h3 class="pcard-title">進出支援事業</h3>
           <p class="pcard-desc">日本企業・経営者のタイ参入を、現地ネットワークと経験で支える。人を繋ぎ、道を作る。</p>
           <p class="pcard-ref">実績：タイ法人設立 10社支援</p>
@@ -379,7 +303,7 @@
     <div class="container fade-in" style="margin-top:48px; transition-delay:0.25s;">
       <a href="introduction.html" class="intro-service-banner" aria-label="人脈紹介サービスの詳細を見る">
         <div class="isb-body">
-          <span class="isb-eyebrow">New Service</span>
+          
           <p class="isb-title">人脈紹介サービス</p>
           <p class="isb-desc">日本で長年かけて築いた人脈を、パタヤから繋ぐ。<br>ヒアリングから約1ヶ月。関係が動き出すところまで伴走します。</p>
         </div>
@@ -397,15 +321,13 @@
   <section id="brands" aria-labelledby="brands-heading">
     <div class="container">
       <div class="fade-in">
-        <span class="section-eyebrow">Brands</span>
         <h2 class="section-title" id="brands-heading">Supported<br>Brands</h2>
-        <div class="section-rule" aria-hidden="true"></div>
       </div>
       <div class="brands-grid fade-in" style="transition-delay:0.15s;">
 
         <a href="https://web.facebook.com/kanpaireuse.pattaya" class="brand-card" target="_blank" rel="noopener noreferrer">
           <div class="brand-card-img">
-            <img src="images/project-kanpai-reuse.jpg" alt="Kanpai Reuse Pattaya" loading="lazy">
+            <img src="images/b-reuse.jpg" alt="Kanpai Reuse Pattaya" loading="lazy">
           </div>
           <div class="brand-card-info">
             <p class="brand-card-name">Kanpai Reuse Pattaya</p>
@@ -415,7 +337,7 @@
 
         <a href="https://web.facebook.com/kanpaitoys" class="brand-card" target="_blank" rel="noopener noreferrer">
           <div class="brand-card-img">
-            <img src="images/project-kanpai.png" alt="Kanpai Toys Pattaya" loading="lazy">
+            <img src="images/b-toys.jpg" alt="Kanpai Toys Pattaya" loading="lazy">
           </div>
           <div class="brand-card-info">
             <p class="brand-card-name">Kanpai Toys Pattaya</p>
@@ -425,7 +347,7 @@
 
         <a href="https://web.facebook.com/kanpaitshop" class="brand-card" target="_blank" rel="noopener noreferrer">
           <div class="brand-card-img">
-            <img src="images/project-kanpai-it.jpg" alt="Kanpai Reuse IT Shop Pattaya" loading="lazy">
+            <img src="images/b-it.jpg" alt="Kanpai Reuse IT Shop Pattaya" loading="lazy">
           </div>
           <div class="brand-card-info">
             <p class="brand-card-name">Kanpai Reuse IT Shop Pattaya</p>
@@ -434,8 +356,8 @@
         </a>
 
         <a href="https://web.facebook.com/menlabo.pattaya" class="brand-card" target="_blank" rel="noopener noreferrer">
-          <div class="brand-card-img">
-            <img src="images/project-menlabo.jpg" alt="MENLABO酒場" loading="lazy">
+          <div class="brand-card-img is-logo is-menlabo">
+            <img src="images/menlabo-logo.svg" alt="MENLABO酒場" loading="lazy">
           </div>
           <div class="brand-card-info">
             <p class="brand-card-name">MENLABO酒場</p>
@@ -444,7 +366,7 @@
         </a>
 
         <a href="https://web.facebook.com/napolinokamathailand" class="brand-card" target="_blank" rel="noopener noreferrer">
-          <div class="brand-card-img">
+          <div class="brand-card-img is-logo">
             <img src="images/project-napoli.jpg" alt="Napoli no Kama TH" loading="lazy">
           </div>
           <div class="brand-card-info">
@@ -465,9 +387,7 @@
       <div class="network-grid">
 
         <div class="network-text fade-in">
-          <span class="section-eyebrow">Connection</span>
           <h2 class="section-title" id="network-heading">Bridging<br>Two Worlds</h2>
-          <div class="section-rule" aria-hidden="true"></div>
           <p class="jp">日本とタイの間に橋を架け、ビジネスや文化、人をつなぎながら、パタヤを中心に新しいつながりを広げています。</p>
           <p>Connecting businesses, cultures, and people across 4,600 km.</p>
           <div class="network-pillars">
@@ -512,9 +432,7 @@
   <section id="media" aria-labelledby="media-heading">
     <div class="container">
       <div class="fade-in">
-        <span class="section-eyebrow">Media</span>
         <h2 class="section-title" id="media-heading">Follow<br>the Journey</h2>
-        <div class="section-rule" aria-hidden="true"></div>
       </div>
 
       <div class="media-grid fade-in" style="transition-delay:0.15s;">
@@ -552,6 +470,15 @@
           <span class="mcard-handle">@chieto_amano</span>
         </a>
 
+        <a href="https://facebook.com/chieto.amano" target="_blank" rel="noopener noreferrer me" class="mcard">
+          <div class="mcard-icon" aria-hidden="true"><svg viewBox="0 0 24 24">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg></div>
+          <span class="mcard-name">Facebook</span>
+          <span class="mcard-handle">chieto.amano</span>
+        </a>
+
       </div>
     </div>
   </section>
@@ -563,9 +490,7 @@
       <div class="contact-grid">
 
         <div class="contact-intro fade-in">
-          <span class="section-eyebrow">Contact</span>
           <h2 id="contact-heading">Let's<br>Connect</h2>
-          <div class="section-rule" style="margin-top:20px;" aria-hidden="true"></div>
           <p class="jp">パタヤでのビジネスや、日本とタイをつなぐご相談など、お気軽にご連絡ください。</p>
           <p>Feel free to reach out for business in Pattaya or connections between Japan and Thailand.</p>
         </div>
