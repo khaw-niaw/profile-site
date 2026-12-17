@@ -39,3 +39,13 @@
 .pcard-bg{position:static!important;aspect-ratio:3/2;transform:none!important}
 .pcard-overlay{position:static!important;background:none!important;padding:30px 32px 36px}
 .pcard-ref{border-top:0!important;padding-top:0!important}
+
+/* 会社：店の写真カードとは別の段。リンクがないので動きは付けない */
+.companies{margin-top:40px}
+.companies-title{font-size:1.25rem;font-weight:700;letter-spacing:.08em;margin:0 0 20px;padding-top:40px;border-top:1px solid rgba(255,255,255,.12)}
+.companies-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.company-card-img{aspect-ratio:2/1;background:#000;border:1px solid rgba(255,255,255,.12);position:relative;overflow:hidden}
+.company-card-img img{display:block;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.company-card-img.is-thenode img{width:56%;height:auto}
+.company-card-img.is-re img{height:74%;width:auto}
+@media(max-width:768px){.companies-grid{grid-template-columns:minmax(0,1fr)}}
