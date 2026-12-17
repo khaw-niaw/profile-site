@@ -49,3 +49,9 @@
 .company-card-img.is-thenode img{width:56%;height:auto}
 .company-card-img.is-re img{height:74%;width:auto}
 @media(max-width:768px){.companies-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* 人脈紹介サービスの帯：上下の余白をそろえる */
+#projects{padding-bottom:0!important}
+#projects .container:has(>.intro-service-banner){margin-top:96px!important}
+#brands{padding-top:96px!important}
+@media(max-width:768px){#projects .container:has(>.intro-service-banner){margin-top:64px!important}#brands{padding-top:64px!important}}
