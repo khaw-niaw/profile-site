@@ -1,4 +1,4 @@
-/* ─── CONTACT FORM (FORMSPREE AJAX) ─── */
+/* ─── CONTACT FORM (GOOGLE APPS SCRIPT) ─── */
 (function () {
   const form = document.getElementById('contactForm');
   const btn = document.getElementById('formSubmitBtn');
@@ -12,11 +12,11 @@
 
     fetch(form.action, {
       method: 'POST',
-      body: new FormData(form),
-      headers: { 'Accept': 'application/json' }
+      body: new URLSearchParams(new FormData(form))
     })
-      .then(function (res) {
-        if (res.ok) {
+      .then(function (res) { return res.json(); })
+      .then(function (data) {
+        if (data.ok) {
           form.style.display = 'none';
           thanks.classList.add('visible');
         } else {
