@@ -21,6 +21,7 @@
 .brand-card-info{padding:18px 0 28px!important}
 .brand-card-img.is-logo{background:#000;border:1px solid rgba(255,255,255,.12);box-sizing:border-box}
 .brand-card-img.is-logo img{object-fit:contain}
+.brand-card-img.is-badge img{padding:4%;box-sizing:border-box}
 .brand-card-img.is-menlabo img{padding:0 14%;box-sizing:border-box}
 /* network: original content; show the whole map (Japan and Pattaya) */
 #network .network-grid{grid-template-columns:1fr!important}
